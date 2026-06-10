@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tian Discipline Manager</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎯 Tian Discipline Manager</h1>
+
+    <div class="rank-box">
+        <h2 id="rank">Pemula</h2>
+        <p>Hari Ke: <span id="streak">0</span></p>
+        <p>EXP: <span id="exp">0</span></p>
+    </div>
+</header>
+
+<!-- DASHBOARD -->
+<section class="card">
+    <h2>📊 Dashboard Hari Ini</h2>
+
+    <div class="stats-grid">
+
+        <div class="stat">
+            <h3>📚 Belajar</h3>
+            <p id="belajarWaktu">00:00:00</p>
+        </div>
+
+        <div class="stat">
+            <h3>📖 Ngaji</h3>
+            <p id="ngajiWaktu">00:00:00</p>
+        </div>
+
+        <div class="stat">
+            <h3>🎮 Game</h3>
+            <p id="gameWaktu">00:00:00</p>
+        </div>
+
+        <div class="stat">
+            <h3>📱 HP</h3>
+            <p id="hpWaktu">00:00:00</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TARGET -->
+<section class="card">
+    <h2>🎯 Target Harian</h2>
+
+    <ul>
+        <li>Belajar Minimal 2 Jam</li>
+        <li>Ngaji Minimal 15 Menit</li>
+        <li>Main Game Maksimal 3 Jam</li>
+        <li>Tidur Sebelum 23:00</li>
+        <li>Sholat 5 Waktu</li>
+    </ul>
+</section>
+
+<!-- SHOLAT -->
+<section class="card">
+    <h2>🕌 Jadwal Sholat</h2>
+
+    <div class="jadwal-grid">
+
+        <div class="jadwal-item">
+            <h3>Subuh</h3>
+            <p>05:00 - 06:00</p>
+            <button id="subuhBtn">✔ Selesai</button>
+            <span id="subuhStatus">Belum</span>
+        </div>
+
+        <div class="jadwal-item">
+            <h3>Dzuhur</h3>
+            <p>12:00 - 13:00</p>
+            <button id="dzuhurBtn">✔ Selesai</button>
+            <span id="dzuhurStatus">Belum</span>
+        </div>
+
+        <div class="jadwal-item">
+            <h3>Ashar</h3>
+            <p>15:00 - 16:00</p>
+            <button id="asharBtn">✔ Selesai</button>
+            <span id="asharStatus">Belum</span>
+        </div>
+
+        <div class="jadwal-item">
+            <h3>Maghrib</h3>
+            <p>18:00 - 19:00</p>
+            <button id="maghribBtn">✔ Selesai</button>
+            <span id="maghribStatus">Belum</span>
+        </div>
+
+        <div class="jadwal-item">
+            <h3>Isya</h3>
+            <p>19:15 - 20:00</p>
+            <button id="isyaBtn">✔ Selesai</button>
+            <span id="isyaStatus">Belum</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- TIMER BELAJAR -->
+<section class="card">
+    <h2>📚 Timer Belajar</h2>
+
+    <h1 id="belajarTimer">00:00:00</h1>
+
+    <div class="btn-group">
+        <button id="mulaiBelajar">▶ Mulai</button>
+        <button id="pauseBelajar">⏸ Pause</button>
+        <button id="resetBelajar">🔄 Reset</button>
+    </div>
+</section>
+
+<!-- TIMER NGAJI -->
+<section class="card">
+    <h2>📖 Timer Ngaji</h2>
+
+    <h1 id="ngajiTimer">00:00:00</h1>
+
+    <div class="btn-group">
+        <button id="mulaiNgaji">▶ Mulai</button>
+        <button id="pauseNgaji">⏸ Pause</button>
+        <button id="resetNgaji">🔄 Reset</button>
+    </div>
+</section>
+
+<!-- TIMER GAME -->
+<section class="card">
+    <h2>🎮 Timer Game</h2>
+
+    <h1 id="gameTimer">00:00:00</h1>
+
+    <div class="btn-group">
+        <button id="mulaiGame">▶ Mulai</button>
+        <button id="pauseGame">⏸ Pause</button>
+        <button id="resetGame">🔄 Reset</button>
+    </div>
+</section>
+
+<!-- TIMER HP -->
+<section class="card">
+    <h2>📱 Timer HP</h2>
+
+    <h1 id="hpTimer">00:00:00</h1>
+
+    <div class="btn-group">
+        <button id="mulaiHP">▶ Mulai</button>
+        <button id="pauseHP">⏸ Pause</button>
+        <button id="resetHP">🔄 Reset</button>
+    </div>
+</section>
+
+<!-- HUKUMAN -->
+<section class="card">
+    <h2>⚠ Hukuman Hari Ini</h2>
+
+    <div id="hukumanBox">
+        Belum Ada Hukuman
+    </div>
+</section>
+
+<!-- LOG AKTIVITAS -->
+<section class="card">
+    <h2>📝 Aktivitas Hari Ini</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Waktu</th>
+                <th>Aktivitas</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="logTable">
+
+        </tbody>
+
+    </table>
+</section>
+
+<!-- PENGATURAN -->
+<section class="card">
+    <h2>⚙ Pengaturan</h2>
+
+    <button id="izinNotif">
+        Aktifkan Notifikasi
+    </button>
+
+    <button id="sinkronSheet">
+        Sinkron ke Google Sheet
+    </button>
+
+</section>
+
+<!-- STATUS -->
+<section class="card">
+    <h2>☁ Status Cloud</h2>
+
+    <p id="cloudStatus">
+        Belum Terhubung
+    </p>
+</section>
+
+<footer>
+    <p>Tian Discipline Manager v1.0</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

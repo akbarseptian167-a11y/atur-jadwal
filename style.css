@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#222;
+    padding:20px;
+}
+
+header{
+    background:#ffffff;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:15px;
+    color:#2c3e50;
+}
+
+.rank-box{
+    background:#eef4ff;
+    padding:15px;
+    border-radius:12px;
+}
+
+.rank-box h2{
+    color:#0077ff;
+    margin-bottom:8px;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#2c3e50;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.stat{
+    background:#f7f9fc;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+    border:1px solid #e2e8f0;
+}
+
+.stat h3{
+    margin-bottom:10px;
+}
+
+.stat p{
+    font-size:20px;
+    font-weight:bold;
+    color:#0077ff;
+}
+
+.jadwal-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.jadwal-item{
+    background:#f8fafc;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+    border:1px solid #dbe4ee;
+}
+
+.jadwal-item h3{
+    margin-bottom:8px;
+}
+
+.jadwal-item p{
+    margin-bottom:10px;
+}
+
+.jadwal-item span{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+button{
+    border:none;
+    border-radius:10px;
+    padding:10px 15px;
+    cursor:pointer;
+    transition:.2s;
+    font-weight:600;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+.btn-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin-top:15px;
+}
+
+.btn-group button{
+    background:#0077ff;
+    color:white;
+}
+
+#subuhBtn,
+#dzuhurBtn,
+#asharBtn,
+#maghribBtn,
+#isyaBtn{
+    background:#16a34a;
+    color:white;
+}
+
+#izinNotif{
+    background:#0077ff;
+    color:white;
+    margin-right:10px;
+}
+
+#sinkronSheet{
+    background:#16a34a;
+    color:white;
+}
+
+#hukumanBox{
+    background:#fff4e5;
+    border:2px dashed #ff9800;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:bold;
+    color:#d97706;
+}
+
+#belajarTimer,
+#ngajiTimer,
+#gameTimer,
+#hpTimer{
+    text-align:center;
+    font-size:40px;
+    color:#0077ff;
+    margin:15px 0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#0077ff;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+#cloudStatus{
+    font-weight:bold;
+    color:#dc2626;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+}
+
+/* STATUS */
+
+.selesai{
+    color:#16a34a !important;
+    font-weight:bold;
+}
+
+.gagal{
+    color:#dc2626 !important;
+    font-weight:bold;
+}
+
+.proses{
+    color:#f59e0b !important;
+    font-weight:bold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    #belajarTimer,
+    #ngajiTimer,
+    #gameTimer,
+    #hpTimer{
+        font-size:30px;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .btn-group{
+        flex-direction:column;
+    }
+
+}
